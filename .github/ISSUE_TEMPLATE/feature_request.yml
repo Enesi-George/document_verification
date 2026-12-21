@@ -1,0 +1,31 @@
+name: Feature request
+description: Suggest a new capability or an improvement.
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: Who needs this, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will we know it is done?
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and security considerations
+      description: Does this collect, store or send personal data? Does it contact external services?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
