@@ -1,0 +1,41 @@
+name: Detector proposal
+description: Propose a new forensic or consistency check, or report that a manipulation evades an existing one.
+labels: ["detector", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Detectors produce **signals, not verdicts**. Every proposal must explain the expected false positives and how the detector will be evaluated.
+        **Do not attach real documents.** Use synthetic or public-domain samples, and say where they came from.
+  - type: textarea
+    id: signal
+    attributes:
+      label: Signal
+      description: What manipulation indicator does this detect, or what does an existing detector miss?
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method
+      description: The technique, with references to published research if there is any.
+    validations:
+      required: true
+  - type: textarea
+    id: false-positives
+    attributes:
+      label: Expected false positives
+      description: Which legitimate processing (scanning, recompression, printing, conversion) could trigger it?
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Evaluation plan
+      description: The dataset (with provenance), the metrics, and the target precision and recall.
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Known limitations
